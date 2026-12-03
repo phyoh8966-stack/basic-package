@@ -12,29 +12,29 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 ;
 const metadata = {
-    metadataBase: new URL("https://phyo-and-eaint.vercel.app"),
-    title: "Phyo & Eaint - Wedding Invitation",
-    description: "We invite you to celebrate our wedding with us!",
+    metadataBase: new URL("https://aung-moe-hein-and-hnin-khet-cho.vercel.app"),
+    title: "Aung Moe Hein & Hnin Khet Cho - Wedding Invitation",
+    description: "စုလျားရစ်ပတ်ထိမ်းမြားမင်္ဂလာဖိတ်ကြားလွှာ — မောင်အောင်မိုးဟိန်း နှင့် မနှင်းခက်ချို (၇.၁၂.၂၀၂၆၊ နန်းထိုက်သူ ဟိုတယ်၊ မကွေးမြို့)",
     openGraph: {
-        title: "Phyo & Eaint - Wedding Invitation",
-        description: "We invite you to celebrate our wedding with us!",
-        url: "https://phyo-and-eaint.vercel.app",
-        siteName: "Phyo & Eaint Wedding",
+        title: "Aung Moe Hein & Hnin Khet Cho - Wedding Invitation",
+        description: "စုလျားရစ်ပတ်ထိမ်းမြားမင်္ဂလာဖိတ်ကြားလွှာ — မောင်အောင်မိုးဟိန်း နှင့် မနှင်းခက်ချို (၇.၁၂.၂၀၂၆၊ နန်းထိုက်သူ ဟိုတယ်၊ မကွေးမြို့)",
+        url: "https://aung-moe-hein-and-hnin-khet-cho.vercel.app",
+        siteName: "Aung Moe Hein & Hnin Khet Cho Wedding",
         images: [
             {
-                url: "/og-image.jpg",
+                url: "https://aung-moe-hein-and-hnin-khet-cho.vercel.app/og-image.jpg?v=2",
                 width: 1200,
                 height: 630,
-                alt: "Wedding Invitation"
+                alt: "Aung Moe Hein & Hnin Khet Cho Wedding Invitation"
             }
         ],
-        locale: "en_US",
+        locale: "my_MM",
         type: "website"
     },
     twitter: {
         card: "summary_large_image",
-        title: "Phyo & Eaint - Wedding Invitation",
-        description: "We invite you to celebrate our wedding with us!",
+        title: "Aung Moe Hein & Hnin Khet Cho - Wedding Invitation",
+        description: "စုလျားရစ်ပတ်ထိမ်းမြားမင်္ဂလာဖိတ်ကြားလွှာ — မောင်အောင်မိုးဟိန်း နှင့် မနှင်းခက်ချို",
         images: [
             "/og-image.jpg"
         ]
@@ -48,12 +48,12 @@ function RootLayout({ children }) {
             children: children
         }, void 0, false, {
             fileName: "[project]/app/layout.tsx",
-            lineNumber: 40,
+            lineNumber: 42,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/app/layout.tsx",
-        lineNumber: 39,
+        lineNumber: 41,
         columnNumber: 5
     }, this);
 }

@@ -80,7 +80,7 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
           transition={{ duration: 1, delay: 0.15 }}
           className="font-display mt-5 text-[3.8rem] font-light leading-[0.83] tracking-[-0.06em] sm:mt-7 sm:text-8xl md:text-9xl"
         >
-          Aung <span className="block py-3 text-[2rem] italic text-[#D4AF37] sm:text-4xl">&</span> Hnin
+          Phyo <span className="block py-3 text-[2rem] italic text-[#D4AF37] sm:text-4xl">&</span> Nwe
         </motion.h1>
         <motion.p
           initial={{ opacity: 0 }}

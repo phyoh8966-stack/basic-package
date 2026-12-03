@@ -1,9 +1,29 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
+function getFormattedFutureDate(daysToAdd = 100): string {
+  const target = new Date();
+  target.setDate(target.getDate() + daysToAdd);
+  const day = String(target.getDate()).padStart(2, "0");
+  const month = target
+    .toLocaleDateString("en-US", { month: "long" })
+    .toUpperCase();
+  const year = target.getFullYear();
+  return `${day}. ${month}. ${year}`;
+}
+
 export default function InvitationCard() {
+  const [weddingDate, setWeddingDate] = useState("13. MARCH. 2027");
+
+  useEffect(() => {
+    setWeddingDate(getFormattedFutureDate(100));
+  }, []);
+
   return (
     <section className="flex justify-center items-center py-12 px-4 bg-[#fdfbf7]">
       {/* Vintage Frame Card Box */}
       <div className="relative max-w-lg w-full bg-[#fcfaf6] border-[6px] border-double border-[#2c2c2c] p-6 sm:p-10 text-center text-neutral-800 shadow-2xl rounded-sm">
-        
         {/* Header Title */}
         <h2 className="text-xl sm:text-2xl font-bold tracking-wide text-neutral-900 mb-2 leading-snug">
           စုလျားရစ်ပတ်ထိမ်းမြားမင်္ဂလာဖိတ်ကြားလွှာ
@@ -21,27 +41,27 @@ export default function InvitationCard() {
           အနန္တောအနန္တငါးပါးဦးထိပ်ထားလျက်
         </p>
 
-        {/* Groom & Parents Section */}
+        {/* Groom & Parents Section (Sample Names) */}
         <div className="text-sm sm:text-base leading-relaxed space-y-1 mb-4">
           <p className="text-xs sm:text-sm text-neutral-600">မကွေးမြို့နေ</p>
           <p className="font-semibold text-neutral-900">
-            ဦးဇော်မိုး + ဒေါ်ဝင်းဌေး တို့၏သား
+            ဦးသိန်းဇော် + ဒေါ်ခင်မာလာ တို့၏သား
           </p>
           <h3 className="text-2xl font-bold py-2 text-neutral-900 tracking-wider">
-            မောင်အောင်မိုးဟိန်း
+            မောင်ဇေယျာဖြိုး
           </h3>
         </div>
 
         <p className="font-bold text-sm my-1 text-neutral-700">နှင့်</p>
 
-        {/* Bride & Parents Section */}
+        {/* Bride & Parents Section (Sample Names) */}
         <div className="text-sm sm:text-base leading-relaxed space-y-1 mb-5">
           <p className="text-xs sm:text-sm text-neutral-600">မကွေးမြို့နေ</p>
           <p className="font-semibold text-neutral-900">
-            ဦးကျော်မြ + ဒေါ်ချိုချိုသန်း တို့၏သမီး
+            ဦးမြင့်နိုင် + ဒေါ်အေးသန္တာ တို့၏သမီး
           </p>
           <h3 className="text-2xl font-bold py-2 text-neutral-900 tracking-wider">
-            မနှင်းခက်ချို (ခ) မချိုစန္ဒာကျော်
+            မနွယ်နီအောင် (ခ) မပန်းအိဖြူ
           </h3>
         </div>
 
@@ -62,7 +82,7 @@ export default function InvitationCard() {
           <div className="flex items-center justify-center gap-2">
             <span className="text-lg">📅</span>
             <span className="font-bold tracking-wider text-base sm:text-lg">
-              7. DECEMBER. 2026
+              {weddingDate}
             </span>
           </div>
           <div className="flex items-center justify-center gap-2">
@@ -83,7 +103,6 @@ export default function InvitationCard() {
             </p>
           </div>
         </div>
-
       </div>
     </section>
   );
